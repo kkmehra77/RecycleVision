@@ -1,0 +1,8 @@
+.venv/
+.venv312/
+__pycache__/
+dataset/
+.idea/
+models/baseline_cnn.keras
+models/mobilenetv2.keras
+models/efficientnetb0.keras
