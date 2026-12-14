@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+baseline_cnn,0.5663,0.6006,0.5663,0.5575
+mobilenetv2,0.8475,0.8509,0.8475,0.8471
+efficientnetb0,0.8713,0.8743,0.8713,0.8712
